@@ -1,0 +1,6 @@
+langchain>=1.0
+langchain-groq
+langchain-community
+langgraph
+python-dotenv
+streamlit
