@@ -76,5 +76,5 @@ if prompt:
                             {"configurable": {"thread_id": "1"}})
 
             answer = response["messages"][-1].content
-            st.chat_message("ai").markdown(answer)
+            st.markdown(answer)
             st.session_state.messages.append({"role": "ai", "content": answer})
